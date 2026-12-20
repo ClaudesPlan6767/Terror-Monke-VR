@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Terror Monk VR</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
+</head>
+<body>
+<div id="splash">
+  <h1>TERROR MONK VR</h1>
+  <p>Explore the compound. Avoid the hunter. Grab the monkes.</p>
+  <button id="play">ENTER GAME</button>
+  <button id="vr" disabled>ENTER VR</button>
+  <p class="small">VR requires Quest Browser and a secure HTTPS GitHub Pages address.</p>
+</div>
+<div id="hud">
+  <div id="status">MONKE COMPOUND</div>
+  <div id="hint">Move your arms to push off floors and walls • Grip to grab</div>
+  <button id="menuBtn">CHEATS</button>
+</div>
+<div id="cheats" class="hidden">
+  <h2>MONKE CHEATS</h2>
+  <button data-cheat="speed">SUPER SPEED: OFF</button>
+  <button data-cheat="monster">BECOME MONSTER: OFF</button>
+  <button data-cheat="tag">TAG NEARBY MONKES</button>
+  <button data-cheat="reset">RESET POSITION</button>
+  <button id="closeCheats">CLOSE</button>
+  <p>In VR: press the X button on the left controller to open/close.</p>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
