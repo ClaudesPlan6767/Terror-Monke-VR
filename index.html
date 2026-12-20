@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Terror Monke VR</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="overlay">
+  <h1>TERROR MONKE</h1>
+  <p>Explore the compound. Avoid the hunter. Grab the monkes.</p>
+  <button id="enterVR">ENTER VR</button>
+  <button id="playDesktop">DESKTOP TEST</button>
+  <p id="status">Load the game, then enter VR on your Quest.</p>
+</div>
+<div id="hud">
+  <button id="cheatToggle">CHEATS</button>
+  <div id="cheatPanel">
+    <b>CHEATS</b>
+    <button id="speedCheat">SUPER SPEED: OFF</button>
+    <button id="monsterCheat">BECOME MONSTER: OFF</button>
+    <button id="tagCheat">TAG NEARBY MONKES</button>
+    <button id="calibrate">CALIBRATE ARMS</button>
+    <button id="closeCheats">CLOSE</button>
+  </div>
+  <div id="help">VR: push hands against floor/walls to move • Grip: grab • X: cheats</div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
