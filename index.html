@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Terror Monk VR</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud">
+  <div class="brand">TERROR MONK <span>VR</span></div>
+  <div id="status">LOADING THE COMPOUND…</div>
+  <div id="counts">MONKES LEFT: <b id="left">19</b></div>
+  <div id="help">Grip + swing arms to move • Point and press trigger to tag • Menu opens cheats</div>
+</div>
+<button id="cheatToggle">☰ CHEATS</button>
+<aside id="cheatPanel" class="hidden">
+  <div class="panelHead">MONKE CONTROL <button id="closeCheats">×</button></div>
+  <button data-cheat="speed">SUPER SPEED: OFF</button>
+  <button data-cheat="monster">BECOME THE MONSTER</button>
+  <button data-cheat="tag">MONKE TAG PULSE</button>
+  <button data-cheat="reset">RESET ROUND</button>
+  <p>Cheats are local sandbox powers for this game.</p>
+</aside>
+<div id="start">
+  <h1>TERROR MONK <span>VR</span></h1>
+  <p>One monster. Nineteen monkes. One enormous compound.</p>
+  <p class="small">Enter VR for arm-swing movement, or play on desktop with WASD + mouse.</p>
+  <button id="play">ENTER THE COMPOUND</button>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
